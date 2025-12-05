@@ -64,7 +64,7 @@ const UseEffectPr = () => {
 
                  
                   <button
-                    onClick={() => navigate(`/admin/author/authordetails/${post.id}`)}
+                    onClick={() => navigate(`authordetails/${post.id}`)}
                     className="mt-auto bg-gradient-to-r from-indigo-600 to-blue-600 text-white py-2.5 rounded-xl font-semibold tracking-wide
               hover:scale-[1.05] active:scale-95 hover:shadow-[0_10px_20px_rgba(0,0,0,0.22)] transition-all duration-300"
                   >

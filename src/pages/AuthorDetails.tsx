@@ -69,7 +69,7 @@ const Viewposts = () => {
               </div>
 
               <button
-                onClick={() => navigate("/admin/author")}
+                onClick={() => navigate("/author")}
                 className="flex items-center gap-2 mx-auto mt-8 px-14 py-3 bg-white/25 backdrop-blur-xl border border-white/50 text-gray-900 font-semibold rounded-2xl shadow-[0_6px_25px_rgba(0,0,0,0.15)] tracking-widehover:bg-white/40 hover:shadow-[0_10px_40px_rgba(0,0,0,0.25)] transition-all duration-300 active:scale-95"
               >
                 <IoArrowBackSharp />Back to Posts

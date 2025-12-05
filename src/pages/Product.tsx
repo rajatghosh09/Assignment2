@@ -188,7 +188,7 @@ const Products = () => {
 
                     <p className="text-sm text-gray-600 font-medium">
                       <span className="text-gray-900 font-semibold">
-                        Category:{" "}
+                        Category:
                       </span>
                       <span className="text-purple-700 capitalize">
                         {item.category}
@@ -220,7 +220,7 @@ const Products = () => {
 
                     <button
                       onClick={() =>
-                        navigate(`/admin/products/viewproduct/${item.id}`)
+                        navigate(`viewproduct/${item.id}`)
                       }
                       className="mt-3 w-full bg-gradient-to-r from-blue-500 to-indigo-600 text-white py-2.5 rounded-xl
                       font-semibold tracking-wide shadow-md hover:shadow-[0_8px_22px_rgba(0,0,0,0.20)] hover:scale-[1.03] active:scale-95 transition-all"

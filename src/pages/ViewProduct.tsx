@@ -40,7 +40,7 @@ const ViewProduct = () => {
       ) : (
         <div className="p-8 min-h-screen bg-gradient-to-br from-[#e8efff] via-[#f3fff7] to-[#fff4ef]">
           <button
-            onClick={() => navigate("/admin/product")}
+            onClick={() => navigate("/product")}
             className="mb-6 inline-flex items-center gap-2 text-white bg-indigo-600 px-5 py-2 rounded-lg shadow 
                         hover:bg-indigo-700 transition"
           >

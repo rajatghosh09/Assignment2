@@ -30,7 +30,7 @@ const Route = createBrowserRouter([
         ),
       },
       {
-        path: "products/viewproduct/:id",
+        path: "product/viewproduct/:id",
         element: (
           <Suspense fallback={<Loader />}>
             <ViewProduct />
